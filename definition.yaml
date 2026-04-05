@@ -1,0 +1,28 @@
+name: Korean
+dictionaries:
+  - for: terms
+    type: embedded
+    url: https://dict.naver.com/dekodict/#/search?query=[LUTE]
+  - for: terms
+    type: embedded
+    url: http://endic.naver.com/search.nhn?sLn=kr&isOnlyViewEE=N&query=[LUTE]
+  - for: terms
+    type: popup
+    url: https://krdict.korean.go.kr/eng/dicMarinerSearch/search?nation=eng&nationCode=6&ParaWordNo=&mainSearchWord=[LUTE]
+  - for: terms
+    type: embedded
+    url: https://dic.daum.net/search.do?dic=eng&q=[LUTE]
+  - for: terms
+    type: embedded
+    url: https://zkorean.com/dictionary/search_results?direction=ke&word=[LUTE]
+  - for: sentences
+    type: popup
+    url: https://www.deepl.com/ko/en/[LUTE]
+show_romanization: false
+
+parser_type: lute_korean
+character_substitutions: ´='|`='|’='|‘='|...=…|..=‥
+split_sentences: .!?:;。！？：；
+split_sentence_exceptions: 것.|Q.|A.|씨.|원.|해.|터.|곳.|돼.|일.|등.|법.|다.|뿐.|셈.|명.|봐.|점.|F.|네.
+word_chars: 가-힣ᄀ-ᇂ
+
